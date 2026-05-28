@@ -23,7 +23,7 @@ export default function App() {
           </nav>
             <nav className="rightnav">
               <Link to="/login" className="rightnavitems">Login</Link>
-              <a className="rightnavitems">/</a>
+              <span className="slash">/</span>
               <Link to="/register" className="rightnavitems">Register</Link>
             </nav>
           </div>
