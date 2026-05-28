@@ -1,0 +1,24 @@
+.milk-drop{
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: splash 0.5s linear forwards;
+  z-index: 9999;
+}
+
+@keyframes splash{
+
+  0%{
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  100%{
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2);
+  }
+}
